@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 511,
-    "produto": 203
+    "oferta": 512,
+    "produto": 204
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-10T21:41:52.547526-03:00",
+      "ultima_coleta_em": "2026-12-11T12:48:44.998494-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,15 +15,15 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-10T21:40:35.896929-03:00",
+      "ultima_coleta_em": "2026-12-11T12:47:26.204032-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 0,
+      "ultima_coleta_qtd": 1,
       "ultima_coleta_status": "ok"
     },
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-10T21:41:01.651368-03:00",
+      "ultima_coleta_em": "2026-12-11T12:47:52.249266-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-10T21:38:43.345633-03:00",
+      "ultima_coleta_em": "2026-12-11T12:45:24.649309-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-10T21:39:24.919306-03:00",
+      "ultima_coleta_em": "2026-12-11T12:46:06.423982-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-10T21:37:41.294770-03:00",
+      "ultima_coleta_em": "2026-12-11T12:44:22.015079-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-10T21:38:12.329539-03:00",
+      "ultima_coleta_em": "2026-12-11T12:44:53.249013-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-10T21:36:19.823586-03:00",
+      "ultima_coleta_em": "2026-12-11T12:42:59.669572-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-10T21:35:58.541371-03:00",
+      "ultima_coleta_em": "2026-12-11T12:42:38.036557-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 8,
+      "ultima_coleta_qtd": 6,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-10T21:36:52.989343-03:00",
+      "ultima_coleta_em": "2026-12-11T12:43:33.377708-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -76140,6 +76140,41 @@
       "oferta_id": 474,
       "preco": 179.99,
       "registrado_em": "2026-12-10T21:35:49.262631-03:00"
+    },
+    {
+      "oferta_id": 511,
+      "preco": 579.98,
+      "registrado_em": "2026-12-11T12:42:33.159439-03:00"
+    },
+    {
+      "oferta_id": 505,
+      "preco": 14.45,
+      "registrado_em": "2026-12-11T12:42:33.159439-03:00"
+    },
+    {
+      "oferta_id": 483,
+      "preco": 19.8,
+      "registrado_em": "2026-12-11T12:42:33.159439-03:00"
+    },
+    {
+      "oferta_id": 507,
+      "preco": 16.76,
+      "registrado_em": "2026-12-11T12:42:33.159439-03:00"
+    },
+    {
+      "oferta_id": 498,
+      "preco": 20.46,
+      "registrado_em": "2026-12-11T12:42:33.159439-03:00"
+    },
+    {
+      "oferta_id": 474,
+      "preco": 179.99,
+      "registrado_em": "2026-12-11T12:42:33.159439-03:00"
+    },
+    {
+      "oferta_id": 65,
+      "preco": 20.99,
+      "registrado_em": "2026-12-11T12:47:19.733879-03:00"
     }
   ],
   "notificacoes": [
@@ -79425,6 +79460,20 @@
       "oferta_id": 509,
       "sucesso": true,
       "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-11T12:42:38.036307-03:00",
+      "erro": "telegram: chat=-1005790137472: ",
+      "oferta_id": 511,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-11T12:47:26.203839-03:00",
+      "erro": null,
+      "oferta_id": 65,
+      "sucesso": true,
+      "tipo": "baixou"
     }
   ],
   "ofertas": {
@@ -85057,8 +85106,8 @@
       "url": "https://www.promobit.com.br/oferta/kit-morte-subita-shampoo-condicionador-spray-reparacao-lola-from-rio-3277329/"
     },
     "461": {
-      "ativa": true,
-      "atualizada_em": "2026-11-30T09:16:39.991662-03:00",
+      "ativa": false,
+      "atualizada_em": "2026-12-11T12:48:50.737898-03:00",
       "coletada_em": "2026-11-30T09:16:39.991662-03:00",
       "desconto_pct": 49,
       "fonte": "promobit",
@@ -85254,7 +85303,7 @@
     },
     "474": {
       "ativa": true,
-      "atualizada_em": "2026-12-10T21:35:49.262631-03:00",
+      "atualizada_em": "2026-12-11T12:42:33.159439-03:00",
       "coletada_em": "2026-12-02T12:38:56.067874-03:00",
       "desconto_pct": 55,
       "fonte": "promobit",
@@ -85394,7 +85443,7 @@
     },
     "483": {
       "ativa": true,
-      "atualizada_em": "2026-12-10T21:35:49.262631-03:00",
+      "atualizada_em": "2026-12-11T12:42:33.159439-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 56,
       "fonte": "promobit",
@@ -85603,8 +85652,8 @@
       "url": "https://www.promobit.com.br/oferta/dream-cream-mascara-de-hidratacao-200g-lola-cosmetics-3298074/"
     },
     "497": {
-      "ativa": true,
-      "atualizada_em": "2026-12-08T04:54:26.670946-03:00",
+      "ativa": false,
+      "atualizada_em": "2026-12-11T12:49:36.012468-03:00",
       "coletada_em": "2026-12-07T19:45:05.412306-03:00",
       "desconto_pct": 42,
       "fonte": "promobit",
@@ -85618,7 +85667,7 @@
     },
     "498": {
       "ativa": true,
-      "atualizada_em": "2026-12-09T15:05:30.895815-03:00",
+      "atualizada_em": "2026-12-11T12:42:33.159439-03:00",
       "coletada_em": "2026-12-07T19:45:05.412306-03:00",
       "desconto_pct": 66,
       "fonte": "promobit",
@@ -85631,8 +85680,8 @@
       "url": "https://www.promobit.com.br/oferta/rapunzel-milk-leave-in-spray-250ml-lola-cosmetics-3302452/"
     },
     "499": {
-      "ativa": true,
-      "atualizada_em": "2026-12-09T01:22:28.051215-03:00",
+      "ativa": false,
+      "atualizada_em": "2026-12-11T12:49:43.785460-03:00",
       "coletada_em": "2026-12-07T19:45:05.412306-03:00",
       "desconto_pct": 69,
       "fonte": "promobit",
@@ -85673,8 +85722,8 @@
       "url": "https://www.promobit.com.br/oferta/tenis-adidas-adizero-drive-rc-feminino-2866504/"
     },
     "500": {
-      "ativa": true,
-      "atualizada_em": "2026-12-08T16:50:30.906244-03:00",
+      "ativa": false,
+      "atualizada_em": "2026-12-11T12:49:48.299198-03:00",
       "coletada_em": "2026-12-08T04:54:26.670946-03:00",
       "desconto_pct": 34,
       "fonte": "promobit",
@@ -85687,8 +85736,8 @@
       "url": "https://www.promobit.com.br/oferta/tenis-nike-v2k-run-3303121/"
     },
     "501": {
-      "ativa": true,
-      "atualizada_em": "2026-12-10T21:35:49.262631-03:00",
+      "ativa": false,
+      "atualizada_em": "2026-12-11T12:49:52.705293-03:00",
       "coletada_em": "2026-12-08T04:54:26.670946-03:00",
       "desconto_pct": 56,
       "fonte": "promobit",
@@ -85744,7 +85793,7 @@
     },
     "505": {
       "ativa": true,
-      "atualizada_em": "2026-12-10T21:35:49.262631-03:00",
+      "atualizada_em": "2026-12-11T12:42:33.159439-03:00",
       "coletada_em": "2026-12-09T15:05:30.895815-03:00",
       "desconto_pct": 64,
       "fonte": "promobit",
@@ -85772,7 +85821,7 @@
     },
     "507": {
       "ativa": true,
-      "atualizada_em": "2026-12-10T21:35:49.262631-03:00",
+      "atualizada_em": "2026-12-11T12:42:33.159439-03:00",
       "coletada_em": "2026-12-10T04:34:03.508238-03:00",
       "desconto_pct": 74,
       "fonte": "promobit",
@@ -85839,6 +85888,20 @@
       "preco_de": 599.99,
       "produto_id": 112,
       "url": "https://www.promobit.com.br/oferta/tenis-asics-gel-pulse-17-se-feminino-3312015/"
+    },
+    "511": {
+      "ativa": true,
+      "atualizada_em": "2026-12-11T12:42:33.159439-03:00",
+      "coletada_em": "2026-12-11T12:42:33.159439-03:00",
+      "desconto_pct": 36,
+      "fonte": "promobit",
+      "hash_unico": "7872b9de251146ff7d9c047cc5dd87bc",
+      "id": 511,
+      "loja": "Nike",
+      "preco_atual": 579.98,
+      "preco_de": 899.99,
+      "produto_id": 203,
+      "url": "https://www.promobit.com.br/oferta/tenis-nike-v2k-run-feminino-3314590/"
     },
     "52": {
       "ativa": false,
@@ -86038,14 +86101,14 @@
     },
     "65": {
       "ativa": true,
-      "atualizada_em": "2026-12-02T12:46:06.008167-03:00",
+      "atualizada_em": "2026-12-11T12:47:19.733879-03:00",
       "coletada_em": "2026-06-24T09:43:45.342507-03:00",
-      "desconto_pct": 0,
+      "desconto_pct": 44,
       "fonte": "americanas",
       "hash_unico": "21d646ac7995f14e92b8e58d27de2a16",
       "id": 65,
       "loja": "Americanas",
-      "preco_atual": 37.29,
+      "preco_atual": 20.99,
       "preco_de": 37.29,
       "produto_id": 47,
       "url": "https://www.americanas.com.br/kit-euroderm-gelato-pistache---vanilla---body-splash-200ml---manteiga-hidratante-200ml/p"
@@ -87613,6 +87676,15 @@
       "marca": "Nike",
       "titulo_normalizado": "tenis nike v2k run",
       "titulo_original": "Tênis Nike V2K Run"
+    },
+    "203": {
+      "categoria": "corrida",
+      "criado_em": "2026-12-11T12:42:33.159505-03:00",
+      "id": 203,
+      "imagem_url": "https://i.promobit.com.br/268/193410252417969977961905207867.png",
+      "marca": "Nike",
+      "titulo_normalizado": "tenis nike v2k run feminino",
+      "titulo_original": "Tênis Nike V2k Run Feminino"
     },
     "21": {
       "categoria": "cabelo",
