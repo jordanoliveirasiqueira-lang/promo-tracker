@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 514,
+    "oferta": 517,
     "produto": 204
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-12T04:58:20.452887-03:00",
+      "ultima_coleta_em": "2026-12-12T20:33:04.139347-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-12T04:57:02.779022-03:00",
+      "ultima_coleta_em": "2026-12-12T20:31:46.054774-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 1,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-12T04:57:28.895947-03:00",
+      "ultima_coleta_em": "2026-12-12T20:32:12.228837-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-12T04:55:09.984668-03:00",
+      "ultima_coleta_em": "2026-12-12T20:29:46.404020-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-12T04:55:51.694824-03:00",
+      "ultima_coleta_em": "2026-12-12T20:30:28.255450-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-12T04:54:07.440895-03:00",
+      "ultima_coleta_em": "2026-12-12T20:28:44.045059-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-12T04:54:38.656394-03:00",
+      "ultima_coleta_em": "2026-12-12T20:29:15.236437-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-12T04:52:42.586447-03:00",
+      "ultima_coleta_em": "2026-12-12T20:27:19.624018-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-12T04:52:21.145857-03:00",
+      "ultima_coleta_em": "2026-12-12T20:26:58.167578-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 5,
+      "ultima_coleta_qtd": 6,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-12T04:53:17.758206-03:00",
+      "ultima_coleta_em": "2026-12-12T20:27:54.515429-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -76205,6 +76205,41 @@
       "oferta_id": 65,
       "preco": 20.99,
       "registrado_em": "2026-12-12T04:57:02.778802-03:00"
+    },
+    {
+      "oferta_id": 514,
+      "preco": 576.53,
+      "registrado_em": "2026-12-12T20:26:41.883880-03:00"
+    },
+    {
+      "oferta_id": 515,
+      "preco": 313.49,
+      "registrado_em": "2026-12-12T20:26:41.883880-03:00"
+    },
+    {
+      "oferta_id": 516,
+      "preco": 161.99,
+      "registrado_em": "2026-12-12T20:26:41.883880-03:00"
+    },
+    {
+      "oferta_id": 483,
+      "preco": 19.8,
+      "registrado_em": "2026-12-12T20:26:41.883880-03:00"
+    },
+    {
+      "oferta_id": 498,
+      "preco": 20.46,
+      "registrado_em": "2026-12-12T20:26:41.883880-03:00"
+    },
+    {
+      "oferta_id": 495,
+      "preco": 17.01,
+      "registrado_em": "2026-12-12T20:26:41.883880-03:00"
+    },
+    {
+      "oferta_id": 65,
+      "preco": 20.99,
+      "registrado_em": "2026-12-12T20:31:46.054576-03:00"
     }
   ],
   "notificacoes": [
@@ -79516,6 +79551,27 @@
       "enviada_em": "2026-12-12T04:52:21.145696-03:00",
       "erro": null,
       "oferta_id": 512,
+      "sucesso": true,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-12T20:26:48.690713-03:00",
+      "erro": null,
+      "oferta_id": 516,
+      "sucesso": true,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-12T20:26:53.502889-03:00",
+      "erro": null,
+      "oferta_id": 515,
+      "sucesso": true,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-12T20:26:58.167384-03:00",
+      "erro": null,
+      "oferta_id": 514,
       "sucesso": true,
       "tipo": "nova"
     }
@@ -85487,7 +85543,7 @@
     },
     "483": {
       "ativa": true,
-      "atualizada_em": "2026-12-12T04:52:09.423864-03:00",
+      "atualizada_em": "2026-12-12T20:26:41.883880-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 56,
       "fonte": "promobit",
@@ -85669,7 +85725,7 @@
     },
     "495": {
       "ativa": true,
-      "atualizada_em": "2026-12-12T04:52:09.423864-03:00",
+      "atualizada_em": "2026-12-12T20:26:41.883880-03:00",
       "coletada_em": "2026-12-06T18:04:07.354554-03:00",
       "desconto_pct": 66,
       "fonte": "promobit",
@@ -85711,7 +85767,7 @@
     },
     "498": {
       "ativa": true,
-      "atualizada_em": "2026-12-12T04:52:09.423864-03:00",
+      "atualizada_em": "2026-12-12T20:26:41.883880-03:00",
       "coletada_em": "2026-12-07T19:45:05.412306-03:00",
       "desconto_pct": 66,
       "fonte": "promobit",
@@ -85822,7 +85878,7 @@
       "url": "https://www.promobit.com.br/oferta/danos-vorazes-shampoo-250ml-lola-cosmetics-3304840/"
     },
     "504": {
-      "ativa": true,
+      "ativa": false,
       "atualizada_em": "2026-12-10T04:34:03.508238-03:00",
       "coletada_em": "2026-12-09T15:05:30.895815-03:00",
       "desconto_pct": 45,
@@ -85892,7 +85948,7 @@
       "url": "https://www.promobit.com.br/oferta/meu-cacho-minha-vida-mascara-450g-lola-cosmetics-3308953/"
     },
     "509": {
-      "ativa": true,
+      "ativa": false,
       "atualizada_em": "2026-12-10T21:35:49.262631-03:00",
       "coletada_em": "2026-12-10T21:35:49.262631-03:00",
       "desconto_pct": 39,
@@ -85974,6 +86030,48 @@
       "preco_de": 899.99,
       "produto_id": 37,
       "url": "https://www.promobit.com.br/oferta/tenis-adidas-adizero-drive-rc-feminino-3316509/"
+    },
+    "514": {
+      "ativa": true,
+      "atualizada_em": "2026-12-12T20:26:41.883880-03:00",
+      "coletada_em": "2026-12-12T20:26:41.883880-03:00",
+      "desconto_pct": 52,
+      "fonte": "promobit",
+      "hash_unico": "d4b7a6a5dd7c4e25d9c90b39bf256e8c",
+      "id": 514,
+      "loja": "Mercado Livre",
+      "preco_atual": 576.53,
+      "preco_de": 1199.99,
+      "produto_id": 10,
+      "url": "https://www.promobit.com.br/oferta/tenis-asics-gel-nimbus-27-feminino-3321724/"
+    },
+    "515": {
+      "ativa": true,
+      "atualizada_em": "2026-12-12T20:26:41.883880-03:00",
+      "coletada_em": "2026-12-12T20:26:41.883880-03:00",
+      "desconto_pct": 55,
+      "fonte": "promobit",
+      "hash_unico": "facec29d2a59b2ffb96848a64034894b",
+      "id": 515,
+      "loja": "Netshoes",
+      "preco_atual": 313.49,
+      "preco_de": 699.99,
+      "produto_id": 112,
+      "url": "https://www.promobit.com.br/oferta/tenis-asics-gel-pulse-17-se-feminino-3321639/"
+    },
+    "516": {
+      "ativa": true,
+      "atualizada_em": "2026-12-12T20:26:41.883880-03:00",
+      "coletada_em": "2026-12-12T20:26:41.883880-03:00",
+      "desconto_pct": 60,
+      "fonte": "promobit",
+      "hash_unico": "37c4f7db420e3b02a6f3b244c8b645f9",
+      "id": 516,
+      "loja": "Netshoes",
+      "preco_atual": 161.99,
+      "preco_de": 399.99,
+      "produto_id": 3,
+      "url": "https://www.promobit.com.br/oferta/tenis-de-corrida-feminino-mizuno-atlantis-2-3321286/"
     },
     "52": {
       "ativa": false,
@@ -86173,7 +86271,7 @@
     },
     "65": {
       "ativa": true,
-      "atualizada_em": "2026-12-12T04:57:02.778802-03:00",
+      "atualizada_em": "2026-12-12T20:31:46.054576-03:00",
       "coletada_em": "2026-06-24T09:43:45.342507-03:00",
       "desconto_pct": 44,
       "fonte": "americanas",
