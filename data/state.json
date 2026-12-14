@@ -7,7 +7,7 @@
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-13T22:57:10.179710-03:00",
+      "ultima_coleta_em": "2026-12-14T13:32:28.588915-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,15 +15,15 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-13T22:55:50.635610-03:00",
+      "ultima_coleta_em": "2026-12-14T13:31:09.241074-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 1,
+      "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
     },
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-13T22:56:16.971076-03:00",
+      "ultima_coleta_em": "2026-12-14T13:31:35.412817-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-13T22:54:06.504634-03:00",
+      "ultima_coleta_em": "2026-12-14T13:29:11.592627-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-13T22:54:48.790922-03:00",
+      "ultima_coleta_em": "2026-12-14T13:29:54.046408-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-13T22:53:03.712387-03:00",
+      "ultima_coleta_em": "2026-12-14T13:28:08.055460-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-13T22:53:34.989861-03:00",
+      "ultima_coleta_em": "2026-12-14T13:28:39.853681-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-13T22:51:40.591712-03:00",
+      "ultima_coleta_em": "2026-12-14T13:26:45.494640-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-13T22:51:18.994862-03:00",
+      "ultima_coleta_em": "2026-12-14T13:26:23.540553-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 6,
+      "ultima_coleta_qtd": 3,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-13T22:52:14.779720-03:00",
+      "ultima_coleta_em": "2026-12-14T13:27:19.275444-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -76305,6 +76305,26 @@
       "oferta_id": 65,
       "preco": 20.99,
       "registrado_em": "2026-12-13T22:55:50.635324-03:00"
+    },
+    {
+      "oferta_id": 518,
+      "preco": 18.0,
+      "registrado_em": "2026-12-14T13:26:23.540184-03:00"
+    },
+    {
+      "oferta_id": 498,
+      "preco": 20.46,
+      "registrado_em": "2026-12-14T13:26:23.540184-03:00"
+    },
+    {
+      "oferta_id": 517,
+      "preco": 134.0,
+      "registrado_em": "2026-12-14T13:26:23.540184-03:00"
+    },
+    {
+      "oferta_id": 65,
+      "preco": 37.29,
+      "registrado_em": "2026-12-14T13:33:40.436962-03:00"
     }
   ],
   "notificacoes": [
@@ -85607,8 +85627,8 @@
       "url": "https://www.promobit.com.br/oferta/shampoo-250ml-lola-cosmetics-morte-subita-3291988/"
     },
     "483": {
-      "ativa": true,
-      "atualizada_em": "2026-12-13T22:51:18.994209-03:00",
+      "ativa": false,
+      "atualizada_em": "2026-12-14T13:32:34.202490-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 56,
       "fonte": "promobit",
@@ -85832,7 +85852,7 @@
     },
     "498": {
       "ativa": true,
-      "atualizada_em": "2026-12-13T22:51:18.994209-03:00",
+      "atualizada_em": "2026-12-14T13:26:23.540184-03:00",
       "coletada_em": "2026-12-07T19:45:05.412306-03:00",
       "desconto_pct": 66,
       "fonte": "promobit",
@@ -86041,8 +86061,8 @@
       "url": "https://www.promobit.com.br/oferta/tenis-de-corrida-feminino-mizuno-atlantis-2-2867705/"
     },
     "510": {
-      "ativa": true,
-      "atualizada_em": "2026-12-10T21:35:49.262631-03:00",
+      "ativa": false,
+      "atualizada_em": "2026-12-14T13:33:10.567120-03:00",
       "coletada_em": "2026-12-10T21:35:49.262631-03:00",
       "desconto_pct": 46,
       "fonte": "promobit",
@@ -86140,7 +86160,7 @@
     },
     "517": {
       "ativa": true,
-      "atualizada_em": "2026-12-13T22:51:18.994209-03:00",
+      "atualizada_em": "2026-12-14T13:26:23.540184-03:00",
       "coletada_em": "2026-12-13T07:08:30.681209-03:00",
       "desconto_pct": 16,
       "fonte": "promobit",
@@ -86154,7 +86174,7 @@
     },
     "518": {
       "ativa": false,
-      "atualizada_em": "2026-12-13T22:51:18.994209-03:00",
+      "atualizada_em": "2026-12-14T13:26:23.540184-03:00",
       "coletada_em": "2026-12-13T22:51:18.994209-03:00",
       "desconto_pct": 64,
       "fonte": "promobit",
@@ -86364,14 +86384,14 @@
     },
     "65": {
       "ativa": true,
-      "atualizada_em": "2026-12-13T22:55:50.635324-03:00",
+      "atualizada_em": "2026-12-14T13:33:40.436931-03:00",
       "coletada_em": "2026-06-24T09:43:45.342507-03:00",
-      "desconto_pct": 44,
+      "desconto_pct": 0,
       "fonte": "americanas",
       "hash_unico": "21d646ac7995f14e92b8e58d27de2a16",
       "id": 65,
       "loja": "Americanas",
-      "preco_atual": 20.99,
+      "preco_atual": 37.29,
       "preco_de": 37.29,
       "produto_id": 47,
       "url": "https://www.americanas.com.br/kit-euroderm-gelato-pistache---vanilla---body-splash-200ml---manteiga-hidratante-200ml/p"
