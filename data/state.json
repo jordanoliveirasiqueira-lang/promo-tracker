@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 520,
-    "produto": 205
+    "oferta": 522,
+    "produto": 206
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-17T13:37:39.104669-03:00",
+      "ultima_coleta_em": "2026-12-17T17:49:40.377742-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-17T13:36:18.665300-03:00",
+      "ultima_coleta_em": "2026-12-17T17:48:21.487091-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 1,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-17T13:36:45.079592-03:00",
+      "ultima_coleta_em": "2026-12-17T17:48:47.729455-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-17T13:34:15.659779-03:00",
+      "ultima_coleta_em": "2026-12-17T17:46:22.899421-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-17T13:34:57.570015-03:00",
+      "ultima_coleta_em": "2026-12-17T17:47:04.762143-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-17T13:33:13.259736-03:00",
+      "ultima_coleta_em": "2026-12-17T17:45:19.958227-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-17T13:33:44.360003-03:00",
+      "ultima_coleta_em": "2026-12-17T17:45:51.266101-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-17T13:31:49.357478-03:00",
+      "ultima_coleta_em": "2026-12-17T17:43:57.622105-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-17T13:31:27.677382-03:00",
+      "ultima_coleta_em": "2026-12-17T17:43:36.269822-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 0,
+      "ultima_coleta_qtd": 2,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-17T13:32:24.110200-03:00",
+      "ultima_coleta_em": "2026-12-17T17:44:31.359323-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -76335,6 +76335,21 @@
       "oferta_id": 65,
       "preco": 24.99,
       "registrado_em": "2026-12-17T13:36:13.696070-03:00"
+    },
+    {
+      "oferta_id": 520,
+      "preco": 499.99,
+      "registrado_em": "2026-12-17T17:43:29.250979-03:00"
+    },
+    {
+      "oferta_id": 521,
+      "preco": 699.99,
+      "registrado_em": "2026-12-17T17:43:29.250979-03:00"
+    },
+    {
+      "oferta_id": 65,
+      "preco": 24.99,
+      "registrado_em": "2026-12-17T17:48:21.486873-03:00"
     }
   ],
   "notificacoes": [
@@ -86231,6 +86246,34 @@
       "produto_id": 2,
       "url": "https://www.promobit.com.br/oferta/rapunzel-milk-leave-in-spray-250ml-lola-cosmetics-2868938/"
     },
+    "520": {
+      "ativa": true,
+      "atualizada_em": "2026-12-17T17:43:29.250979-03:00",
+      "coletada_em": "2026-12-17T17:43:29.250979-03:00",
+      "desconto_pct": 44,
+      "fonte": "promobit",
+      "hash_unico": "2eb1781834ac8fbcb532e6a29a233465",
+      "id": 520,
+      "loja": "Netshoes",
+      "preco_atual": 499.99,
+      "preco_de": 899.99,
+      "produto_id": 205,
+      "url": "https://www.promobit.com.br/oferta/tenis-de-corrida-asics-gel-cumulus-28-feminino-3332983/"
+    },
+    "521": {
+      "ativa": true,
+      "atualizada_em": "2026-12-17T17:43:29.250979-03:00",
+      "coletada_em": "2026-12-17T17:43:29.250979-03:00",
+      "desconto_pct": 50,
+      "fonte": "promobit",
+      "hash_unico": "3bb1ee274bd2d010ad85da4beea8f2c5",
+      "id": 521,
+      "loja": "Netshoes",
+      "preco_atual": 699.99,
+      "preco_de": 1399.99,
+      "produto_id": 176,
+      "url": "https://www.promobit.com.br/oferta/tenis-asics-gel-nimbus-28-feminino-3332741/"
+    },
     "53": {
       "ativa": false,
       "atualizada_em": "2026-06-26T02:55:56.349128-03:00",
@@ -86415,7 +86458,7 @@
     },
     "65": {
       "ativa": true,
-      "atualizada_em": "2026-12-17T13:36:13.696070-03:00",
+      "atualizada_em": "2026-12-17T17:48:21.486873-03:00",
       "coletada_em": "2026-06-24T09:43:45.342507-03:00",
       "desconto_pct": 33,
       "fonte": "americanas",
@@ -88008,6 +88051,15 @@
       "marca": "Tenis infantil masc",
       "titulo_normalizado": "tenis infantil menino fila play preto 36",
       "titulo_original": "Tênis Infantil Menino Fila Play Preto 36"
+    },
+    "205": {
+      "categoria": "corrida",
+      "criado_em": "2026-12-17T17:43:29.251044-03:00",
+      "id": 205,
+      "imagem_url": "https://i.promobit.com.br/268/447014882817974478036490086486.png",
+      "marca": "Asics",
+      "titulo_normalizado": "tenis de corrida asics gel-cumulus 28 feminino",
+      "titulo_original": "Tenis de Corrida Asics Gel-Cumulus 28 Feminino"
     },
     "21": {
       "categoria": "cabelo",
