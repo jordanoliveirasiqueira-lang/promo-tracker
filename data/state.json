@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 522,
+    "oferta": 523,
     "produto": 206
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-25T20:54:34.333872-03:00",
+      "ultima_coleta_em": "2026-12-26T00:34:34.251071-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-25T20:53:17.523755-03:00",
+      "ultima_coleta_em": "2026-12-26T00:31:38.554415-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 1,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-25T20:53:43.944228-03:00",
+      "ultima_coleta_em": "2026-12-26T00:32:04.832584-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-25T20:51:34.407682-03:00",
+      "ultima_coleta_em": "2026-12-26T00:29:53.901709-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-25T20:52:16.059933-03:00",
+      "ultima_coleta_em": "2026-12-26T00:30:35.678174-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-25T20:50:32.113784-03:00",
+      "ultima_coleta_em": "2026-12-26T00:28:51.773814-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-25T20:51:03.321655-03:00",
+      "ultima_coleta_em": "2026-12-26T00:29:22.781255-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-25T20:49:09.336376-03:00",
+      "ultima_coleta_em": "2026-12-26T00:27:30.170811-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-25T20:48:47.874153-03:00",
+      "ultima_coleta_em": "2026-12-26T00:27:08.822638-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 0,
+      "ultima_coleta_qtd": 1,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-25T20:49:43.336460-03:00",
+      "ultima_coleta_em": "2026-12-26T00:28:03.455689-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -76545,6 +76545,16 @@
       "oferta_id": 65,
       "preco": 26.99,
       "registrado_em": "2026-12-25T20:53:17.523567-03:00"
+    },
+    {
+      "oferta_id": 522,
+      "preco": 499.99,
+      "registrado_em": "2026-12-26T00:27:08.822375-03:00"
+    },
+    {
+      "oferta_id": 65,
+      "preco": 26.99,
+      "registrado_em": "2026-12-26T00:31:38.554241-03:00"
     }
   ],
   "notificacoes": [
@@ -86469,6 +86479,20 @@
       "produto_id": 176,
       "url": "https://www.promobit.com.br/oferta/tenis-asics-gel-nimbus-28-feminino-3332741/"
     },
+    "522": {
+      "ativa": false,
+      "atualizada_em": "2026-12-26T00:27:08.822375-03:00",
+      "coletada_em": "2026-12-26T00:27:08.822375-03:00",
+      "desconto_pct": 44,
+      "fonte": "promobit",
+      "hash_unico": "26bce0267cb1941d061d9028dcdf44fa",
+      "id": 522,
+      "loja": "Netshoes",
+      "preco_atual": 499.99,
+      "preco_de": 899.99,
+      "produto_id": 205,
+      "url": "https://www.promobit.com.br/oferta/tenis-de-corrida-asics-gel-cumulus-28-feminino-3352281/"
+    },
     "53": {
       "ativa": false,
       "atualizada_em": "2026-06-26T02:55:56.349128-03:00",
@@ -86653,7 +86677,7 @@
     },
     "65": {
       "ativa": true,
-      "atualizada_em": "2026-12-25T20:53:17.523567-03:00",
+      "atualizada_em": "2026-12-26T00:31:38.554241-03:00",
       "coletada_em": "2026-06-24T09:43:45.342507-03:00",
       "desconto_pct": 28,
       "fonte": "americanas",
