@@ -7,7 +7,7 @@
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-28T22:22:28.687666-03:00",
+      "ultima_coleta_em": "2026-12-29T05:29:03.164475-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-28T22:21:11.435694-03:00",
+      "ultima_coleta_em": "2026-12-29T05:27:44.910130-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 1,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-28T22:21:37.536579-03:00",
+      "ultima_coleta_em": "2026-12-29T05:28:11.305866-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-28T22:19:20.919231-03:00",
+      "ultima_coleta_em": "2026-12-29T05:25:49.010364-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-28T22:20:02.511866-03:00",
+      "ultima_coleta_em": "2026-12-29T05:26:31.243614-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-28T22:18:18.736526-03:00",
+      "ultima_coleta_em": "2026-12-29T05:24:45.908916-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-28T22:18:49.850286-03:00",
+      "ultima_coleta_em": "2026-12-29T05:25:17.417823-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-28T22:16:57.155813-03:00",
+      "ultima_coleta_em": "2026-12-29T05:23:21.218124-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,7 +71,7 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-28T22:16:35.827902-03:00",
+      "ultima_coleta_em": "2026-12-29T05:22:59.745242-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -79,7 +79,7 @@
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-28T22:17:30.490610-03:00",
+      "ultima_coleta_em": "2026-12-29T05:23:56.455347-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -76620,6 +76620,11 @@
       "oferta_id": 65,
       "preco": 26.99,
       "registrado_em": "2026-12-28T22:21:11.435525-03:00"
+    },
+    {
+      "oferta_id": 65,
+      "preco": 26.99,
+      "registrado_em": "2026-12-29T05:27:44.909854-03:00"
     }
   ],
   "notificacoes": [
@@ -86742,7 +86747,7 @@
     },
     "65": {
       "ativa": true,
-      "atualizada_em": "2026-12-28T22:21:11.435525-03:00",
+      "atualizada_em": "2026-12-29T05:27:44.909854-03:00",
       "coletada_em": "2026-06-24T09:43:45.342507-03:00",
       "desconto_pct": 28,
       "fonte": "americanas",
